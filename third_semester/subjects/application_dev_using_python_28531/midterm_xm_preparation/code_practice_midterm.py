@@ -65,3 +65,28 @@ if n < 0:
     print(f"You entered a negative number which is {n}, so please try again!")
 else:
     print(f"The number of factorial {n} is: {fact(n)}")
+
+
+print("\n")
+
+
+# ==================
+# check prime number using function
+# ==================
+def check_prime(n):
+    if n == 1:
+        return 0
+    else:
+        for i in range(2, n):
+            if n % i == 0:
+                return 0
+
+        return 1
+
+
+num = int(input("Enter a number to check prime or not: "))
+
+if check_prime(num) == 1:
+    print(f"{num} is a prime number.")
+else:
+    print(f"{num} is not a prime number.")
