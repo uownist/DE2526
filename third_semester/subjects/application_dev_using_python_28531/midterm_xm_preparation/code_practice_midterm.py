@@ -45,3 +45,23 @@ ani_two = Turtle("Cat")
 
 ani_one.run()
 ani_two.run()
+
+
+print("\n")
+
+
+# ==================
+# find factorial mark
+# ==================
+def fact(n):
+    if n == 0:
+        return 1
+    else:
+        return n * fact(n - 1)
+
+
+n = int(input("Enter a positive number: "))
+if n < 0:
+    print(f"You entered a negative number which is {n}, so please try again!")
+else:
+    print(f"The number of factorial {n} is: {fact(n)}")
