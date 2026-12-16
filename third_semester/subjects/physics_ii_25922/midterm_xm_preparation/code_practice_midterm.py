@@ -20,3 +20,28 @@ class Calculator:
 # create object
 uownist = Calculator()
 uownist.calculate(5, 6)
+
+print("\n")
+
+
+# =====================
+# inheritance and polymorphism use kore ekti python programm likho
+# =====================
+class Animal:
+    def __init__(self, name):
+        self.name = name
+
+    def run(self):
+        print(f"{self.name} runs fast")
+
+
+class Turtle(Animal):
+    def run(self):
+        print(f"{self.name} runs slowly")
+
+
+ani_one = Animal("Tiger")
+ani_two = Turtle("Cat")
+
+ani_one.run()
+ani_two.run()
