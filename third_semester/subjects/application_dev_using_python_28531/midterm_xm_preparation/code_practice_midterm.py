@@ -90,3 +90,21 @@ if check_prime(num) == 1:
     print(f"{num} is a prime number.")
 else:
     print(f"{num} is not a prime number.")
+
+
+print("\n")
+
+
+# ====================
+# function use kore 1-100 porjonto odd numbers er summation ber korar program
+def summation():
+    total_sum = 0
+
+    for i in range(1, 101):
+        if i % 2 != 0:
+            total_sum += i
+
+    print(f"Total sum of odd numbers between 1-100 is: {total_sum}")
+
+
+summation()
