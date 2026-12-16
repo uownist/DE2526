@@ -108,3 +108,27 @@ def summation():
 
 
 summation()
+
+print("\n")
+
+
+# =====================
+# find triangle are
+# =====================
+import math
+
+
+def triangle_area():
+    a = int(input("Enter the value of a: "))
+    b = int(input("Enter the value of b: "))
+    c = int(input("Enter the value of c: "))
+
+    if (a + b) > c and (b + c) > a and (a + c) > b:
+        s = (a + b + c) / 2
+        area = math.sqrt(s * (s - a) * (s - b) * (s - c))
+        print(f"The area of this trianlge is: {area}")
+    else:
+        print("Trianlge is not possible")
+
+
+triangle_area()
