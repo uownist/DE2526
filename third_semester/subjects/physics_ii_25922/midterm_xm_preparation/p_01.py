@@ -1,0 +1,22 @@
+# class use kore duiti number er +, -, * and / nirnoyer program lekho
+class Calculator:
+    def calculate(self, a, b):
+        # addition
+        print(f"Addition {a} + {b} -> {a + b}")
+
+        # subtraction
+        print(f"Substraction {a} - {b} -> {a - b}")
+
+        # multiplication
+        print(f"Multiplication {a} x {b} -> {a * b}")
+
+        # division
+        if b != 0:
+            print(f"Division {a} / {b} -> {a / b}")
+        else:
+            print(f"{a} is not divisable by {b}, please try again!")
+
+
+# create object
+uownist = Calculator()
+uownist.calculate(5, 6)
