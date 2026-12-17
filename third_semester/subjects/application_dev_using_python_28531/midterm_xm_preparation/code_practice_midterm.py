@@ -156,3 +156,24 @@ b = int(input("Enter the value of b: "))
 c = int(input("Enter the value of c: "))
 
 t_area = Triangle(a, b, c)
+
+print("\n")
+
+
+# ===============================
+# tinti numbers er moddhe big number ber korar program using class
+# ===============================
+class max3num:
+    def __init__(self, a, b, c):
+        if a > b and a > c:
+            print(f"{a} is maximum number")
+        elif b > a and b > c:
+            print(f"{b} is maximum number")
+        else:
+            print(f"{c} is maximum number")
+
+
+n1 = int(input("Enter the first number: "))
+n2 = int(input("Enter the second number: "))
+n3 = int(input("Enter the third number: "))
+max3num = max3num(n1, n2, n3)
