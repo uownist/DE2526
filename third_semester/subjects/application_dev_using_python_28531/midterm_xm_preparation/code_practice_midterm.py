@@ -177,3 +177,29 @@ n1 = int(input("Enter the first number: "))
 n2 = int(input("Enter the second number: "))
 n3 = int(input("Enter the third number: "))
 max3num = max3num(n1, n2, n3)
+
+print("\n")
+
+
+# ====================
+# dighat somikoron er mul nirnoy using class
+# ====================
+class QuardraticEq:
+    def __init__(self, a, b, c):
+        import math
+
+        d = (b * b) - (4 * a * c)
+
+        if d < 0:
+            print("Roots Aare imaginary")
+        else:
+            x1 = (-b + math.sqrt(d)) / 2
+            x2 = (-b - math.sqrt(d)) / 2
+            print("X1=%.2f" % x1, "X2=%.2f" % x2)
+            print("Roots are real")
+
+
+x = int(input("X = "))
+y = int(input("Y = "))
+z = int(input("Z = "))
+qrdeq = QuardraticEq(x, y, z)
