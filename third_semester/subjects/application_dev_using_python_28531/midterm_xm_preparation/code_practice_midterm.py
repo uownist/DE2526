@@ -132,3 +132,27 @@ def triangle_area():
 
 
 triangle_area()
+
+print("\n")
+
+
+# ====================
+# class use kore trivuj er khetrofol ber kora
+# ====================
+class Triangle:
+    def __init__(self, a, b, c):
+        import math
+
+        if (a + b) > c and (b + c) > a and (a + c) > b:
+            s = (a + b + c) / 2
+            area = math.sqrt(s * (s - a) * (s - b) * (s - c))
+            print(f"Trianlge area is: {area}")
+        else:
+            print("Triangle is not possible")
+
+
+a = int(input("Enter the value of a: "))
+b = int(input("Enter the value of b: "))
+c = int(input("Enter the value of c: "))
+
+t_area = Triangle(a, b, c)
